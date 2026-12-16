@@ -53,6 +53,17 @@ def test_fractional_points_can_sum_to_total(tmp_path: Path) -> None:
     assert load_rubric(write_rubric(tmp_path, data)).total_points == 0.8
 
 
+def test_notes_are_kept(tmp_path: Path) -> None:
+    data = make_rubric()
+    data["notes"] = "Built-in sorts earn no credit."
+    rubric = load_rubric(write_rubric(tmp_path, data))
+    assert rubric.notes == "Built-in sorts earn no credit."
+
+
+def test_notes_are_optional(tmp_path: Path) -> None:
+    assert load_rubric(write_rubric(tmp_path, make_rubric())).notes == ""
+
+
 def test_duplicate_id_is_rejected(tmp_path: Path) -> None:
     data = make_rubric()
     data["categories"][1]["id"] = "category_1"

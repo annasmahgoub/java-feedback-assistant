@@ -95,9 +95,12 @@ A folder containing one or more `.java` files, compiled together with `javac *.j
       "max_points": 15,
       "description": "Sorts correctly, including empty, single-element, and duplicate inputs. Merge step handles both halves fully."
     }
-  ]
+  ],
+  "notes": "Built-in sorts earn no sort credit."
 }
 ```
+
+`notes` is optional: grading rules that apply to every category. It goes into the review prompt with the rest of the rubric.
 
 Rules checked when loading (fail with a clear error if broken):
 - `id` values are unique, lowercase, snake_case.

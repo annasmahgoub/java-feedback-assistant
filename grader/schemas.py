@@ -18,3 +18,4 @@ class Rubric(BaseModel):
     assignment: str
     total_points: float
     categories: list[RubricCategory]
+    notes: str = ""  # optional grading rules that apply to every category

@@ -72,6 +72,7 @@ The CLI accepts explicit paths, but the normal layout is one folder per assignme
 assignments/<assignment_name>/
   description.md            # required: the handout
   rubric.json               # required: see 3.3
+  *.csv                     # optional: provided data files, e.g. people.csv
   reference/                # optional: a correct solution (.java files)
   instructor_tests/         # optional: a hand-written test driver (see 4.4)
   generated_tests/          # written by `grader generate-tests`
@@ -163,7 +164,7 @@ The evaluation (section 9) measures how good the generated tests are, so the REA
 
 Module: `grader/java_runner.py`
 
-1. Copy the submission and the test driver into a fresh temp directory.
+1. Copy the submission, the test driver, and any `*.csv` files from the top level of the assignment folder into a fresh temp directory. Copy only `*.csv`, never the whole folder, so `answer_key.json` can't end up next to student code. The provided CSV replaces a submission's own file of the same name. Run Java with this directory as its working directory so `people.csv` is found by its plain name.
 2. `javac -d out *.java` with a 30 s timeout. Capture stderr.
 3. If compilation fails: record the compiler errors, skip tests, and continue to the LLM review (a non-compiling submission still deserves feedback).
 4. If it compiles: `java -cp out GeneratedTests` with a 10 s timeout, parse the output lines (4.3).

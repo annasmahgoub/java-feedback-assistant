@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Compiled Java
+*.class
+
+# Evaluation and review outputs (final tables get an exception later)
+results/

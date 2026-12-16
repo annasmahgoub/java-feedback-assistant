@@ -1,0 +1,25 @@
+{
+  "assignment": "sorting_lab",
+  "total_points": 100,
+  "categories": [
+    {"id": "people_class", "name": "People class", "max_points": 10,
+     "description": "Five private fields (2), constructor sets all five (3), getId() (2), toString() shows all five fields (3)."},
+    {"id": "file_reading", "name": "File reading and parsing", "max_points": 15,
+     "description": "Opens people.csv and skips the header (3), splits and trims each row (3), parses id and age as ints (3), loads all 10 records correctly (4), closes the reader and handles a missing file without crashing (2)."},
+    {"id": "arraylist_management", "name": "ArrayList management", "max_points": 10,
+     "description": "ArrayList<People> is the main data structure (4), stores whole People objects (2), Read Data replaces the old list (3), no duplicates on reload (1)."},
+    {"id": "menu_controls", "name": "Menu and controls", "max_points": 10,
+     "description": "Shows all 7 options (2), repeats after each action (2), each choice calls the right operation (3), 7 exits (1), invalid choice handled (1), choices 2-6 with no data show a message (1)."},
+    {"id": "display_data", "name": "Display data", "max_points": 10,
+     "description": "Shows all five fields per record (5), keeps the current order (3), tells the user to load data when empty (2)."},
+    {"id": "merge_sort", "name": "Merge sort", "max_points": 15,
+     "description": "Own recursive split with a correct base case (4), merge gives correct ascending order and keeps leftovers from both halves (7), compares getId() numerically (2), records stay intact (2)."},
+    {"id": "bubble_sort", "name": "Bubble sort", "max_points": 10,
+     "description": "Own adjacent compare-and-swap with ascending order (6), compares getId() numerically (2), records stay intact (2)."},
+    {"id": "selection_sort", "name": "Selection sort", "max_points": 10,
+     "description": "Own minimum-index selection and swap with ascending order (6), compares getId() numerically (2), records stay intact (2)."},
+    {"id": "insertion_sort", "name": "Insertion sort", "max_points": 10,
+     "description": "Own shift-and-insert logic with ascending order (6), compares getId() numerically (2), records stay intact (2)."}
+  ],
+  "notes": "Built-in sorts (Collections.sort, List.sort, Arrays.sort, streams) earn no sort credit. Give partial credit for real custom logic even if a small bug breaks it. Each category is scored on its own."
+}

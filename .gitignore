@@ -227,3 +227,6 @@ __marimo__/
 
 # Evaluation and review outputs (final tables get an exception later)
 results/
+
+# macOS Finder metadata
+.DS_Store

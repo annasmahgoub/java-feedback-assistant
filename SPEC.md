@@ -147,7 +147,7 @@ TEST <name> FAIL expected=<...> actual=<...>
 TEST <name> ERROR <ExceptionClass>: <message>
 ```
 
-The driver catches exceptions per test so one crash doesn't stop the rest. The Python side also enforces a **per-run timeout** (default 10 s) and records `TIMEOUT` for any test whose line never appeared. Lines that don't match the format are ignored and logged.
+The driver catches exceptions per test so one crash doesn't stop the rest. The Python side also enforces a **per-run timeout** (default 10 s) and records a status for any test whose line never appeared: `TIMEOUT` if the run hit the timeout, or `ERROR` ("no result line") if the driver exited early, for example after a crash outside the per-test catch. Lines that don't match the format are ignored and logged.
 
 ### 4.4 Validation and the instructor fallback
 

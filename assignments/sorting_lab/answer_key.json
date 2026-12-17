@@ -1,0 +1,490 @@
+{
+  "sub_01": {
+    "bugs": [],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "dev"
+  },
+  "sub_02": {
+    "bugs": [
+      {
+        "bug_id": "sub_02_b1",
+        "file": "Main.java",
+        "line_start": 178,
+        "line_end": 186,
+        "rubric_category_id": "merge_sort",
+        "type": "missing_step",
+        "description": "merge() never copies the records left over in the right half, so the merged list is too short and the copy back into the list throws IndexOutOfBoundsException."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 8.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "dev"
+  },
+  "sub_03": {
+    "bugs": [
+      {
+        "bug_id": "sub_03_b1",
+        "file": "Main.java",
+        "line_start": 232,
+        "line_end": 232,
+        "rubric_category_id": "bubble_sort",
+        "type": "off_by_one",
+        "description": "The inner loop bound is n - 2 - i, one comparison short, so the last unsorted record is never compared."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 7.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "dev"
+  },
+  "sub_04": {
+    "bugs": [
+      {
+        "bug_id": "sub_04_b1",
+        "file": "Main.java",
+        "line_start": 93,
+        "line_end": 95,
+        "rubric_category_id": "file_reading",
+        "type": "missing_step",
+        "description": "The header row is not skipped, so parsing \"id\" as an int throws an uncaught NumberFormatException."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 8.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "dev"
+  },
+  "sub_05": {
+    "bugs": [
+      {
+        "bug_id": "sub_05_b1",
+        "file": "Main.java",
+        "line_start": 61,
+        "line_end": 61,
+        "rubric_category_id": "menu_controls",
+        "type": "non_termination",
+        "description": "Choice 7 sets running to true instead of false, so the menu never exits."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 9.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "dev"
+  },
+  "sub_06": {
+    "bugs": [
+      {
+        "bug_id": "sub_06_b1",
+        "file": "Main.java",
+        "line_start": 68,
+        "line_end": 68,
+        "rubric_category_id": "menu_controls",
+        "type": "compile_error",
+        "description": "Missing semicolon after scanner.close(), so the program does not compile."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 9.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "dev"
+  },
+  "sub_07": {
+    "bugs": [
+      {
+        "bug_id": "sub_07_b1",
+        "file": "Main.java",
+        "line_start": 142,
+        "line_end": 142,
+        "rubric_category_id": "display_data",
+        "type": "wrong_data",
+        "description": "Display Data prints the id, name, age and city but leaves out the state."
+      },
+      {
+        "bug_id": "sub_07_b2",
+        "file": "Main.java",
+        "line_start": 259,
+        "line_end": 261,
+        "rubric_category_id": "selection_sort",
+        "type": "wrong_placement",
+        "description": "The swap is inside the inner loop, so records are swapped before the minimum is known and the order is wrong."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 9.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 6.0,
+      "insertion_sort": 10.0
+    },
+    "split": "dev"
+  },
+  "sub_08": {
+    "bugs": [
+      {
+        "bug_id": "sub_08_b1",
+        "file": "Main.java",
+        "line_start": 277,
+        "line_end": 277,
+        "rubric_category_id": "insertion_sort",
+        "type": "off_by_one",
+        "description": "The shift loop uses j > 0 instead of j >= 0, so a record is never moved into index 0."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 7.0
+    },
+    "split": "dev"
+  },
+  "sub_09": {
+    "bugs": [],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "test"
+  },
+  "sub_10": {
+    "bugs": [],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "test"
+  },
+  "sub_11": {
+    "bugs": [
+      {
+        "bug_id": "sub_11_b1",
+        "file": "Main.java",
+        "line_start": 166,
+        "line_end": 166,
+        "rubric_category_id": "merge_sort",
+        "type": "compile_error",
+        "description": "merge() calls getID(), but People defines getId(), so the program does not compile."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 13.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "test"
+  },
+  "sub_12": {
+    "bugs": [
+      {
+        "bug_id": "sub_12_b1",
+        "file": "Main.java",
+        "line_start": 196,
+        "line_end": 196,
+        "rubric_category_id": "merge_sort",
+        "type": "non_termination",
+        "description": "The base case is n <= 0 instead of n <= 1, so a one-record list recurses until StackOverflowError."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 11.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "test"
+  },
+  "sub_13": {
+    "bugs": [
+      {
+        "bug_id": "sub_13_b1",
+        "file": "Main.java",
+        "line_start": 122,
+        "line_end": 122,
+        "rubric_category_id": "arraylist_management",
+        "type": "missing_step",
+        "description": "The old list is not cleared before the new records are added, so reading twice gives 20 records."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 6.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "test"
+  },
+  "sub_14": {
+    "bugs": [
+      {
+        "bug_id": "sub_14_b1",
+        "file": "Main.java",
+        "line_start": 234,
+        "line_end": 234,
+        "rubric_category_id": "bubble_sort",
+        "type": "wrong_comparison",
+        "description": "The comparison uses < instead of >, so the list ends up in descending order."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 4.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "test"
+  },
+  "sub_15": {
+    "bugs": [
+      {
+        "bug_id": "sub_15_b1",
+        "file": "Main.java",
+        "line_start": 251,
+        "line_end": 251,
+        "rubric_category_id": "selection_sort",
+        "type": "wrong_initialization",
+        "description": "minIndex starts at 0 instead of i, so already-placed records are swapped back out."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 6.0,
+      "insertion_sort": 10.0
+    },
+    "split": "test"
+  },
+  "sub_16": {
+    "bugs": [
+      {
+        "bug_id": "sub_16_b1",
+        "file": "Main.java",
+        "line_start": 277,
+        "line_end": 282,
+        "rubric_category_id": "insertion_sort",
+        "type": "missing_step",
+        "description": "The saved record is never written back with people.set(j + 1, key), so records are lost and others are duplicated."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 2.0
+    },
+    "split": "test"
+  },
+  "sub_17": {
+    "bugs": [
+      {
+        "bug_id": "sub_17_b1",
+        "file": "Main.java",
+        "line_start": 142,
+        "line_end": 144,
+        "rubric_category_id": "display_data",
+        "type": "wrong_data",
+        "description": "Display Data prints the list saved when the file was read, so it always shows file order instead of the current sorted order."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 7,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "test"
+  },
+  "sub_18": {
+    "bugs": [
+      {
+        "bug_id": "sub_18_b1",
+        "file": "Main.java",
+        "line_start": 105,
+        "line_end": 105,
+        "rubric_category_id": "file_reading",
+        "type": "wrong_data",
+        "description": "Age is parsed from column 0 (the id) instead of column 2, so every age is wrong."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 9.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "test"
+  },
+  "sub_19": {
+    "bugs": [
+      {
+        "bug_id": "sub_19_b1",
+        "file": "Main.java",
+        "line_start": 115,
+        "line_end": 117,
+        "rubric_category_id": "file_reading",
+        "type": "missing_error_handling",
+        "description": "A missing people.csv is rethrown as a RuntimeException, so the program crashes instead of showing a message."
+      },
+      {
+        "bug_id": "sub_19_b2",
+        "file": "Main.java",
+        "line_start": 64,
+        "line_end": 66,
+        "rubric_category_id": "menu_controls",
+        "type": "missing_error_handling",
+        "description": "The default case only breaks, so an invalid choice shows no message."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 13.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 9.0,
+      "display_data": 10.0,
+      "merge_sort": 15.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "test"
+  },
+  "sub_20": {
+    "bugs": [
+      {
+        "bug_id": "sub_20_b1",
+        "file": "Main.java",
+        "line_start": 195,
+        "line_end": 195,
+        "rubric_category_id": "merge_sort",
+        "type": "banned_builtin",
+        "description": "mergeSort calls Collections.sort, which the handout forbids, instead of a student-written merge sort."
+      }
+    ],
+    "ta_scores": {
+      "people_class": 10.0,
+      "file_reading": 15.0,
+      "arraylist_management": 10.0,
+      "menu_controls": 10.0,
+      "display_data": 10.0,
+      "merge_sort": 0.0,
+      "bubble_sort": 10.0,
+      "selection_sort": 10.0,
+      "insertion_sort": 10.0
+    },
+    "split": "test"
+  }
+}
